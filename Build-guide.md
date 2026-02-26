@@ -5,8 +5,8 @@
 - **MX switches**
   * Quantity: 58
 - **Diodes**
-  - Supports **SMT diodes**
-  - Supports **through-hole diodes**
+  - Supports **1N4148W SMT diodes**
+  - Supports **1N4148 through-hole diodes**
   * Quantity: 58
 - **RP2040 Zero MCU**
   * Quantity: 2 (One for each half)
